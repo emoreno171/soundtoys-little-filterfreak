@@ -62,3 +62,4 @@ Answer: Adopt the habit of setting resonance to a quarter and leaving it there f
 Soundtoys Little Filterfreak is a product of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product names and trademarks belong to their respective owners.
 
 <!-- m:a4b68889cd -->
+
